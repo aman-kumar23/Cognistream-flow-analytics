@@ -1,0 +1,22 @@
+{
+  "total_events": 1000,
+  "flow_rate_pct": 32.5,
+  "interruption_share_pct": 29.5,
+  "avg_cognitive_load": 5.36,
+  "avg_load_by_team": {
+    "Analytics-UI": 5.31,
+    "Core-Platform": 5.46,
+    "Data-Infra": 5.31
+  },
+  "avg_load_by_sprint": {
+    "SPRINT_42": 5.45,
+    "SPRINT_43": 5.26
+  },
+  "avg_context_switches_by_tool": {
+    "CI/CD": 2.22,
+    "GitHub": 0.87,
+    "IDE": 0.79,
+    "Jira": 2.46,
+    "Slack": 5.16
+  }
+}
