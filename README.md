@@ -14,3 +14,7 @@ CogniStream Dashboard PowerBI_dashboard.png
 KPIs: Flow Rate %, Interruption Share %, Avg Cognitive Load, Avg Context Switches
 Slicers: Sprint ID (SPRINT_42, SPRINT_43), Team, Date Range
 Dataset: cognistream_flow_clean (1000 rows)
+
+## CogniStream Dashboard
+Dashboard File: Cognistream_dashboard.pbix
+KPIs: Flow Rate %, Interruption Share %, Avg Cognitive Load, Avg Context Switches (cognistream_flow_clean)
